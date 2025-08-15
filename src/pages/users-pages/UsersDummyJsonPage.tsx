@@ -1,9 +1,9 @@
-import {UsersDummyJsonComponent} from "../../components/users-components/UsersDummyJsonComponent.tsx";
+import {UsersComponentDummyJson} from "../../components/users-components/users-components-dummyjson/UsersComponentDummyJson.tsx";
 
 export const UsersDummyJsonPage = () => {
     return (
         <div>
-            <UsersDummyJsonComponent/>
+            <UsersComponentDummyJson/>
         </div>
     );
 };
