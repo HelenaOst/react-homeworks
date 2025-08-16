@@ -1,4 +1,4 @@
-import {CommentsDummyJsonComponent} from "../../components/comments-components/CommentsDummyJsonComponent.tsx";
+import {CommentsDummyJsonComponent} from "../../components/comments-components/comments-components-dummyjson/CommentsDummyJsonComponent.tsx";
 
 export const CommentsDummyJsonPage = () => {
     return (

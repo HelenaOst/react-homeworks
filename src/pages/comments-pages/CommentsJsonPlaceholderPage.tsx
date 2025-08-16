@@ -1,4 +1,4 @@
-import {CommentsJsonPlaceholderComponent} from "../../components/comments-components/CommentsJsonPlaceholderComponent.tsx";
+import {CommentsJsonPlaceholderComponent} from "../../components/comments-components/comments-components-jsonplaceholder/CommentsJsonPlaceholderComponent.tsx";
 
 export const CommentsJsonPlaceholderPage = () => {
     return (

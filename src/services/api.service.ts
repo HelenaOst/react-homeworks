@@ -9,7 +9,7 @@ import type {ICommentJsonplaceholder} from "../models/models-jsonplaceholder/ICo
 import type {ICommentDummy} from "../models/models-dummyjson/ICommentDummy.ts";
 import type {ICommentsResponseDummy} from "../models/models-dummyjson/ICommentsResponseDummy.ts";
 
-export const userService = {
+export const getService = {
     getUsersOfJsonPlaceholder: async (): Promise<IUserJsonplaceholder[]> => {
         return await fetch(urls.users.allUsersOfJsonplaceholder)
         .then(res => res.json())
